@@ -28,7 +28,7 @@
 ## 🛠️ ជំនាញបច្ចេកវិទ្យា (My Skills)
 
 ### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,sass,bootstrap" />
 
 ### Backend
 <img src="https://skillicons.dev/icons?i=nodejs,python" />
