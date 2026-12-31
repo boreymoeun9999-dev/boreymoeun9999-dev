@@ -57,44 +57,6 @@ Hello! I'm **Borey Moeun**, a second-year IT student at Passerelles Numériques 
 
 ---
 
-## 🚀 FEATURED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/boreymoeun9999-dev">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=boreymoeun9999-dev&repo=My-Profile&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/boreymoeun9999-dev">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=boreymoeun9999-dev&repo=flask&theme=tokyonight&hide_border=true" />
-</a>
-
-<br/>
-
-<a href="https://github.com/boreymoeun9999-dev?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20All%20Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## 📊 GITHUB STATISTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=boreymoeun9999-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=boreymoeun9999-dev&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=boreymoeun9999-dev&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 📈 CONTRIBUTION GRAPH
 
 <div align="center">
