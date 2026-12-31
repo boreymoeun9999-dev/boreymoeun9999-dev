@@ -52,7 +52,7 @@ Hello! I'm **Borey Moeun**, a second-year IT student at Passerelles Numériques 
 ### 🗄️ Database & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,mysql&theme=dark" />
 </p>
 
 ---
