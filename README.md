@@ -31,10 +31,10 @@
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 
 ### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express,python" />
+<img src="https://skillicons.dev/icons?i=nodejs,python" />
 
 ### Database & Tools
-<img src="https://skillicons.dev/icons?i=postgres,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=postgres,git,github,vscode,mysql" />
 
 ---
 
